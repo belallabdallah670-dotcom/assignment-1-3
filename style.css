@@ -1,0 +1,190 @@
+.clear {
+  clear: both;
+}
+body {
+  background-color: rgba(255, 255, 255, 0.122);
+}
+.white {
+  color: white;
+}
+.whiteleft {
+  color: white;
+  float: left;
+  margin: 0px 5px;
+}
+.cards {
+  border-radius: 5%;
+  text-align: center;
+  margin: 0px 200px;
+}
+.card1 {
+  background-color: rgb(39, 39, 116);
+  color: white;
+  border-radius: 5%;
+}
+.cards14 {
+  display: inline-block;
+}
+
+.link {
+  display: inline-block;
+  margin-inline: 20px;
+  padding-block: 20px;
+}
+.card2 {
+  background-color: rgba(247, 241, 249, 0.74);
+  border-radius: 5%;
+}
+.card21 {
+  margin-inline: 20px;
+}
+.card22 {
+  text-align: left;
+}
+img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  display: block;
+  float: left;
+}
+.card24 {
+  float: right;
+  width: 70%;
+  margin-top: 50px;
+}
+span {
+  color: blue;
+}
+.card25 {
+  padding-bottom: 50px;
+  text-align:;
+}
+.card3 {
+  background-color: rgba(247, 241, 249, 0.74);
+  border-radius: 5%;
+}
+.card31 {
+  margin-inline: 20px;
+}
+.card32 {
+  text-align: left;
+}
+.card33 {
+  text-align: left;
+  margin-block: 20px;
+}
+.card34 {
+  text-align: center;
+  display: inline-block;
+  padding-bottom: 50px;
+}
+.card341 {
+  background-color: rgb(218, 218, 235);
+  border-radius: 5%;
+  display: inline-block;
+}
+.card342 {
+  background-color: rgb(218, 218, 235);
+  border-radius: 5%;
+  display: inline-block;
+}
+.card343 {
+  background-color: rgb(218, 218, 235);
+  border-radius: 5%;
+  display: inline-block;
+}
+.card344 {
+  background-color: rgb(218, 218, 235);
+  border-radius: 5%;
+  display: inline-block;
+}
+.card4 {
+  background-color: rgba(247, 241, 249, 0.74);
+  border-radius: 5%;
+}
+.card41 {
+  margin-inline: 20px;
+}
+.card42 {
+  text-align: left;
+}
+.card43 {
+  background-color: rgb(218, 218, 235);
+  padding-left: 10px;
+  border-radius: 5%;
+  border-left: solid;
+  border-width: 5px;
+  border-left-color: rgb(54, 54, 216);
+}
+.img1 {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: block;
+  float: left;
+}
+.card432 {
+  float: left;
+  margin-left: 10px;
+}
+.card433 {
+  text-align: left;
+  padding-bottom: 20px;
+}
+.card44 {
+  background-color: rgb(218, 218, 235);
+  padding-left: 10px;
+  border-radius: 5%;
+  border-left: solid;
+  border-width: 5px;
+  border-left-color: rgb(54, 54, 216);
+}
+.img2 {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: block;
+  float: left;
+}
+.card442 {
+  float: left;
+  margin-left: 10px;
+}
+.card443 {
+  text-align: left;
+  padding-bottom: 20px;
+  margin-left: 10px;
+}
+.card5 {
+  background-color: rgb(39, 39, 116);
+  color: white;
+  border-radius: 5%;
+}
+.card51 {
+  margin-inline: 20px;
+}
+.card52 {
+  text-align: left;
+}
+.card53 {
+  text-align: left;
+}
+.card54 {
+  display: inline-block;
+  text-align:;
+}
+.class6 {
+  background-color: rgb(34, 32, 32);
+  width: 50px;
+  height: 20px;
+}
+.card61 {
+  background-color: rgb(34, 32, 32);
+  border-radius: 10px;
+  color: white;
+  width: 100%;
+  height: 50px;
+  text-align: center;
+  padding-top: 25px;
+}
